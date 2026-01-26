@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CV Bonatua</title>
+
+  <!-- AOS -->
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="loader">
+  <div class="loader-text">LOADING CV...</div>
+</div>
+<button class="theme-toggle" onclick="toggleTheme()">🌓</button>
+
+<div class="container" data-aos="fade-up">
+  <div class="header">
+    <div class="photo" data-aos="zoom-in">
+      <img src="bonatua.jpg">
+    </div>
+    <div class="header-info">
+      <h1 data-aos="fade-left">Bonatua Parsaoran Sipayung</h1>
+      <p>IT Support</p>
+      <p>Email: xbonss@gmail.com | Telp: 081284123413</p>
+      <p>Jakarta Selatan</p>
+    </div>
+  </div>
+
+  <h2 data-aos="fade-right">Profil</h2>
+  <div class="section" data-aos="fade-up">
+    Profesional IT dengan motivasi tinggi dan adaptif.
+  </div>
+
+  <h2 data-aos="fade-right">Pendidikan</h2>
+  <div class="section" data-aos="fade-up">
+    <b>UNINDRA</b><br>
+    Teknik Informatika (2019–2023)<br>
+    IPK 3.99
+  </div>
+
+  <h2 data-aos="fade-right">Keahlian</h2>
+  <div class="skills">
+    <div class="skill" data-aos="flip-up">HTML</div>
+    <div class="skill" data-aos="flip-up">CSS</div>
+    <div class="skill" data-aos="flip-up">JavaScript</div>
+    <div class="skill" data-aos="flip-up">Office</div>
+  </div>
+
+  <h2 data-aos="fade-right">Timeline Karier</h2>
+
+<div class="timeline">
+  <div class="timeline-item" data-aos="fade-right">
+    <span>2011</span>
+    <p>SMK Grafika Desa Putera – Tenaga Kependidikan</p>
+  </div>
+
+  <div class="timeline-item" data-aos="fade-left">
+    <span>2019–2023</span>
+    <p>UNINDRA – Teknik Informatika</p>
+  </div>
+</div>
+
+
+  <div class="footer">
+    © 2026 Bonatua Parsaoran Sipayung
+  </div>
+</div>
+
+<!-- SCRIPT -->
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script>
+AOS.init({ duration: 900, once: true });
+
+function toggleTheme(){
+  document.body.classList.toggle("light");
+}
+</script>
+
+</body>
+</html>
